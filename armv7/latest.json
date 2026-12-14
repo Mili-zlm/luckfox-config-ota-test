@@ -1,11 +1,11 @@
 {
   "app_id": "luckfox-config",
-  "version": "v0.0.4",
+  "version": "v0.0.5",
   "platform": "linux-armv7",
-  "download_url": "https://mili-zlm.github.io/luckfox-config-ota-test/releases/v0.0.4/luckfox-config-arm",
+  "download_url": "https://mili-zlm.github.io/luckfox-config-ota-test/releases/v0.0.5/luckfox-config-arm",
   "size": 8519864,
-  "sha256": "ed91ff83d328cb756fa14b49702ce0c7e88bb84dc6b24003fbb63d37b715a1fe",
+  "sha256": "fffa04e8a7d8b49c030119806f05d89f1983916c95b6b8379dda84f5d809afd1",
   "change_log": {
-    "zh": "v0.0.4"
+    "zh": "v0.0.5"
   }
 }
